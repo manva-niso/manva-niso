@@ -79,8 +79,8 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
       </p>
       <p>Client project: full-stack storefront and custom admin management dashboard (private source).</p>
       <p align="center">
-        <a href="https://github.com/manva-niso/The-Crumbs-Club-Showcase"><b>Case Study</b></a> ·
-        <a href="https://the-crumbs-clubs.vercel.app/#home"><b>Live Site</b></a>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><b>Case Study</b></a> ·
+        <a href="https://the-crumbs-clubs.vercel.app/home"><b>Live Site</b></a>
       </p>
     </td>
     <td valign="top">
