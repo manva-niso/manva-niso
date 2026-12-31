@@ -126,11 +126,6 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         </a>
       </p>
       <p>Shared digital journaling web application for capturing entries, memories, and milestones together.</p>
-      <details>
-        <summary>▸ View all pages (2)</summary>
-        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/01-login.png" width="250" alt="Login Page" /></a><br/>
-        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/03-register.png" width="250" alt="Register Page" /></a>
-      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a> ·
         <a href="https://couple-jornal.vercel.app/login"><b>Live App</b></a>
