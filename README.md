@@ -115,11 +115,14 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
     <td valign="top" width="33%">
       <h3 align="center">Couple Journal</h3>
       <p align="center">
-        <em>(Live preview URL coming soon)</em>
+        <a href="https://github.com/manva-niso/Couple-Jornal">
+          <img src="./assets/couple-journal/01-login.png" width="260" alt="Couple Journal (Chitthiya) Screenshot" />
+        </a>
       </p>
       <p>Shared digital journaling web application for capturing entries, memories, and milestones together.</p>
       <p align="center">
-        <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a> ·
+        <a href="https://couple-jornal.vercel.app/login"><b>Live App</b></a>
       </p>
     </td>
   </tr>
