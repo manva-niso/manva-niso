@@ -16,17 +16,10 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
 
 ## Connect With Me 🤝
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/vaman-soni-nc0pic/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vamanwork9@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/vaman_soni" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaman-soni-nc0pic/) — [linkedin.com/in/vaman-soni-nc0pic](https://www.linkedin.com/in/vaman-soni-nc0pic/)
+- [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vamanwork9@gmail.com) — [vamanwork9@gmail.com](mailto:vamanwork9@gmail.com)
+- [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM_HANDLE) — [instagram.com/YOUR_INSTAGRAM_HANDLE](https://instagram.com/YOUR_INSTAGRAM_HANDLE)
 
 ---
 
