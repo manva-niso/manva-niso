@@ -122,13 +122,19 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
       <h3 align="center">Couple Journal</h3>
       <p align="center">
         <a href="https://github.com/manva-niso/Couple-Jornal">
-          <img src="./assets/couple-journal/01-login.png" width="260" alt="Couple Journal (Chitthiya) Screenshot" />
+          <img src="./assets/couple-journal/03-book.png" width="260" alt="Couple Journal (Chitthiya) Book View" />
         </a>
       </p>
       <p>Shared digital journaling web application for capturing entries, memories, and milestones together.</p>
+      <details>
+        <summary>▸ View all pages (3)</summary>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/01-login.png" width="250" alt="Login Page" /></a><br/>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/02-scroll.png" width="250" alt="Scroll Journal View" /></a><br/>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/03-book.png" width="250" alt="Diary Book View" /></a>
+      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a> ·
-        <a href="https://couple-jornal.vercel.app/login"><b>Live App</b></a>
+        <a href="https://letterschitthiya.vercel.app/login"><b>Live App</b></a>
       </p>
     </td>
   </tr>
