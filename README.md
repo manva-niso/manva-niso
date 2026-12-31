@@ -26,10 +26,12 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
 
 <table>
   <tr>
-    <td valign="top">
+    <td valign="top" width="33%">
       <h3 align="center">ForgeLM</h3>
       <p align="center">
-        <img src="./assets/forgelm.png" width="260" alt="ForgeLM Screenshot" />
+        <a href="https://github.com/manva-niso/ForgeLM">
+          <img src="./assets/forgelm/01-site.png" width="260" alt="ForgeLM Screenshot" />
+        </a>
       </p>
       <p>5.25M-param GPT trained from scratch in PyTorch with QLoRA int4 (6.27MB), 123 tok/s CPU KV-cache, FastAPI & Docker.</p>
       <p align="center">
@@ -38,10 +40,12 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         <a href="https://manva-niso.github.io/ForgeLM/"><b>Site</b></a>
       </p>
     </td>
-    <td valign="top">
+    <td valign="top" width="33%">
       <h3 align="center">Job Market Pulse</h3>
       <p align="center">
-        <img src="./assets/datawarehouse.png" width="260" alt="DataWarehouse Screenshot" />
+        <a href="https://github.com/manva-niso/DataWarehouse.">
+          <img src="./assets/datawarehouse/01-site.png" width="260" alt="DataWarehouse Screenshot" />
+        </a>
       </p>
       <p>Multi-source ETL/ELT data warehouse in Databricks Delta Lake with an 11-mart SCD2 star schema and BI dashboards.</p>
       <p align="center">
@@ -49,22 +53,33 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         <a href="https://manva-niso.github.io/DataWarehouse./"><b>Live Site</b></a>
       </p>
     </td>
-    <td valign="top">
+    <td valign="top" width="33%">
       <h3 align="center">Distributor OMS</h3>
       <p align="center">
-        <img src="./assets/distributor-oms.png" width="260" alt="Distributor OMS Screenshot" />
+        <a href="https://github.com/manva-niso/Distributor-Order-Management-System">
+          <img src="./assets/distributor-oms/01-site.png" width="260" alt="Distributor OMS Screenshot" />
+        </a>
       </p>
       <p>Full-stack Distributor Order Management System with authenticated portal, order workflows, and live deployment.</p>
+      <details>
+        <summary>▸ View all pages (2)</summary>
+        <a href="https://github.com/manva-niso/Distributor-Order-Management-System"><img src="./assets/distributor-oms/01-site.png" width="250" alt="Telemetry Site" /></a><br/>
+        <a href="https://github.com/manva-niso/Distributor-Order-Management-System"><img src="./assets/distributor-oms/02-login.png" width="250" alt="B2B Trade Login" /></a>
+      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/Distributor-Order-Management-System"><b>Code</b></a> ·
         <a href="https://distributor-order-management-system.vercel.app/login"><b>Live App</b></a> ·
         <a href="https://manva-niso.github.io/Distributor-Order-Management-System/"><b>Site</b></a>
       </p>
     </td>
-    <td valign="top">
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
       <h3 align="center">Retail DB Analysis</h3>
       <p align="center">
-        <img src="./assets/retail-analysis.png" width="260" alt="Retail Database Analysis Screenshot" />
+        <a href="https://github.com/manva-niso/Retail_database_analysis">
+          <img src="./assets/retail-analysis/01-site.png" width="260" alt="Retail Database Analysis Screenshot" />
+        </a>
       </p>
       <p>Large-scale retail transaction analytics and customer segmentation pipeline with interactive reporting.</p>
       <p align="center">
@@ -72,26 +87,39 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         <a href="https://manva-niso.github.io/Retail_database_analysis/"><b>Live Site</b></a>
       </p>
     </td>
-    <td valign="top">
+    <td valign="top" width="33%">
       <h3 align="center">The Crumbs Club</h3>
       <p align="center">
-        <img src="./assets/crumbs-club.png" width="260" alt="The Crumbs Club Screenshot" />
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase">
+          <img src="./assets/crumbs-club/01-home.png" width="260" alt="The Crumbs Club Screenshot" />
+        </a>
       </p>
       <p>Client project: full-stack storefront and custom admin management dashboard (private source).</p>
+      <details>
+        <summary>▸ View all pages &amp; Admin (9)</summary>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/01-home.png" width="250" alt="Home Hero" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/02-about.png" width="250" alt="About Section" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/03-packs.png" width="250" alt="Packs Menu" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/04-shop.png" width="250" alt="Interactive Shop" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/05-connect.png" width="250" alt="Connect Form" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/06-faq.png" width="250" alt="FAQ &amp; Footer" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/07-admin-content.png" width="250" alt="Admin Site Content" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/08-admin-media.png" width="250" alt="Admin Media Library" /></a><br/>
+        <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><img src="./assets/crumbs-club/09-admin-sync.png" width="250" alt="Admin Sheet Sync" /></a>
+      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/the-crumbs-club-showcase"><b>Case Study</b></a> ·
         <a href="https://the-crumbs-clubs.vercel.app/home"><b>Live Site</b></a>
       </p>
     </td>
-    <td valign="top">
+    <td valign="top" width="33%">
       <h3 align="center">Couple Journal</h3>
       <p align="center">
-        <img src="./assets/couple-journal.png" width="260" alt="Couple Journal Screenshot" />
+        <em>(Live preview URL coming soon)</em>
       </p>
       <p>Shared digital journaling web application for capturing entries, memories, and milestones together.</p>
       <p align="center">
-        <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a> ·
-        <a href="YOUR_LIVE_URL_HERE"><b>Live App</b></a>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a>
       </p>
     </td>
   </tr>
