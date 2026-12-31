@@ -48,6 +48,12 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         </a>
       </p>
       <p>Multi-source ETL/ELT data warehouse in Databricks Delta Lake with an 11-mart SCD2 star schema and BI dashboards.</p>
+      <details>
+        <summary>▸ View all pages (3)</summary>
+        <a href="https://github.com/manva-niso/DataWarehouse."><img src="./assets/datawarehouse/01-site.png" width="250" alt="Job Explorer" /></a><br/>
+        <a href="https://github.com/manva-niso/DataWarehouse."><img src="./assets/datawarehouse/02-market-intelligence.png" width="250" alt="Market Intelligence" /></a><br/>
+        <a href="https://github.com/manva-niso/DataWarehouse."><img src="./assets/datawarehouse/03-enterprise-hub.png" width="250" alt="Enterprise &amp; Fresher Hub" /></a>
+      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/DataWarehouse."><b>Code</b></a> ·
         <a href="https://manva-niso.github.io/DataWarehouse./"><b>Live Site</b></a>
@@ -120,6 +126,11 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
         </a>
       </p>
       <p>Shared digital journaling web application for capturing entries, memories, and milestones together.</p>
+      <details>
+        <summary>▸ View all pages (2)</summary>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/01-login.png" width="250" alt="Login Page" /></a><br/>
+        <a href="https://github.com/manva-niso/Couple-Jornal"><img src="./assets/couple-journal/03-register.png" width="250" alt="Register Page" /></a>
+      </details>
       <p align="center">
         <a href="https://github.com/manva-niso/Couple-Jornal"><b>Code</b></a> ·
         <a href="https://couple-jornal.vercel.app/login"><b>Live App</b></a>
