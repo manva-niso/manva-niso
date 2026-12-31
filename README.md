@@ -16,7 +16,6 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
 
 ## Connect With Me 🤝
 
-
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaman-soni-nc0pic/) — [linkedin.com/in/vaman-soni-nc0pic](https://www.linkedin.com/in/vaman-soni-nc0pic/)
 - [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:vamanwork9@gmail.com) — [vamanwork9@gmail.com](mailto:vamanwork9@gmail.com)
 - [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM_HANDLE) — [instagram.com/YOUR_INSTAGRAM_HANDLE](https://instagram.com/YOUR_INSTAGRAM_HANDLE)
@@ -78,11 +77,10 @@ Building ML systems, LLM pipelines, and production data warehouses from scratch.
       <p align="center">
         <img src="./assets/crumbs-club.png" width="260" alt="The Crumbs Club Screenshot" />
       </p>
-      <p>Full-stack storefront web application with customer-facing UI and a dedicated admin management dashboard.</p>
+      <p>Client project: full-stack storefront and custom admin management dashboard (private source).</p>
       <p align="center">
-        <a href="https://github.com/manva-niso/The-Crumbs-Clubs"><b>Code</b></a> ·
-        <a href="https://the-crumbs-clubs.vercel.app/#home"><b>Live App</b></a> ·
-        <a href="https://the-crumbs-clubs.vercel.app/admin"><b>Admin</b></a>
+        <a href="https://github.com/manva-niso/The-Crumbs-Club-Showcase"><b>Case Study</b></a> ·
+        <a href="https://the-crumbs-clubs.vercel.app/#home"><b>Live Site</b></a>
       </p>
     </td>
     <td valign="top">
